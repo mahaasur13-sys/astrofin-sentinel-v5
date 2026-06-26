@@ -49,3 +49,14 @@ GitHub Actions run linting, security scan, and tests on every push. See `.github
 compose stack.
 
 ### 7 workflow files.
+
+## CodeRabbit Review Test
+
+Этот раздел добавлен для тестирования автоматического код-ревью через CodeRabbit.
+Проверяется, что GitHub App корректно оставляет комментарии к PR.
+
+## Code Review Status
+
+- [x] README обновлён
+- [ ] CodeRabbit оставил ревью
+- [ ] Комментарии обработаны
